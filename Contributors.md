@@ -725,6 +725,7 @@ Rongxin Zhang
 - [Laura Vazquez](https://github.com/lauravazquezp)
 - [Lavanya B Y](https://github.com/lavanya23-8)
 - [Leo Xu](https://github.com/LeoXu8)
+- [Letícia Grazielly](https://github.com/Roshibune)
 - [Likhith S Gowda](https://github.com/Likhi2005)
 - [Lily](https://github.com/lilypandey)
 - [Liquuid1](https://github.com/Liquuid1)
